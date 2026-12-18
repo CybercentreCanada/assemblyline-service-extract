@@ -47,6 +47,17 @@ RUN cd pycdc && cmake . && make && mv pycdc /tmp/pycdc && mv pycdas /tmp/pycdas
 RUN sed -i '0,/return new ASTNodeList(defblock->nodes());/s/return new ASTNodeList(defblock->nodes());/break;/' pycdc/ASTree.cpp
 RUN cd pycdc && make && mv pycdc /tmp/pycdc.patched
 
+
+# Build UnAutoIt from source with current Go to avoid shipping a stale Go 1.17.6 binary (GO-2026-6809)
+FROM golang:1.27 AS unautoit-build
+ENV GONOPROXY=github.com/x0r19x91/libautoit
+RUN git config --global url."https://github.com/CrackerCat/libautoit".insteadOf "https://github.com/x0r19x91/libautoit" && \
+    git init /src/unautoit && cd /src/unautoit && \
+    git fetch --depth 1 https://github.com/digitalsleuth/UnAutoIt.git 6c55d052c61f51c46d7150176118a9263b72bf38 && \
+    git checkout FETCH_HEAD && \
+    CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o /tmp/UnAutoIt.bin .
+
+
 FROM base
 
 COPY --chown=assemblyline:assemblyline --from=build /var/lib/assemblyline/.local /var/lib/assemblyline/.local
@@ -71,6 +82,7 @@ USER assemblyline
 # Copy service code
 WORKDIR /opt/al_service
 COPY . .
+COPY --chown=assemblyline:assemblyline --from=unautoit-build /tmp/UnAutoIt.bin /opt/al_service/extract/UnAutoIt.bin
 
 # Patch version in manifest
 ARG version=1.0.0.dev1
