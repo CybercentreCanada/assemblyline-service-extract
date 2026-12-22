@@ -61,9 +61,9 @@ RUN git config --global url."https://github.com/CrackerCat/libautoit".insteadOf 
 FROM base
 
 COPY --chown=assemblyline:assemblyline --from=build /var/lib/assemblyline/.local /var/lib/assemblyline/.local
-COPY --chown=assemblyline:assemblyline --from=build /tmp/pycdc /usr/bin/pycdc
-COPY --chown=assemblyline:assemblyline --from=build /tmp/pycdc.patched /usr/bin/pycdc.patched
-COPY --chown=assemblyline:assemblyline --from=build /tmp/pycdas /usr/bin/pycdas
+COPY --chown=root:root --from=build /tmp/pycdc /usr/bin/pycdc
+COPY --chown=root:root --from=build /tmp/pycdc.patched /usr/bin/pycdc.patched
+COPY --chown=root:root --from=build /tmp/pycdas /usr/bin/pycdas
 
 # Install 7z
 ADD https://github.com/ip7z/7zip/releases/download/26.02/7z2602-linux-x64.tar.xz /7z-linux.tar.xz
@@ -82,7 +82,7 @@ USER assemblyline
 # Copy service code
 WORKDIR /opt/al_service
 COPY . .
-COPY --chown=assemblyline:assemblyline --from=unautoit-build /tmp/UnAutoIt.bin /opt/al_service/extract/UnAutoIt.bin
+COPY --chown=root:root --from=unautoit-build /tmp/UnAutoIt.bin /opt/al_service/extract/UnAutoIt.bin
 
 # Patch version in manifest
 ARG version=1.0.0.dev1
