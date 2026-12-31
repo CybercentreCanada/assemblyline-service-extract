@@ -1,3 +1,4 @@
+import glob
 import os
 import subprocess
 import tempfile
@@ -8,43 +9,75 @@ from assemblyline_v4_service.common.result import ResultTextSection
 
 
 def extract_pst(request: ServiceRequest, working_directory, timeout, log):
-    """Convert Outlook mailbox messages to EMLs for the normal extraction pipeline."""
+    """Convert Outlook mailbox items to files (EML, VCF, ICS) for the normal extraction pipeline.
+
+    Returns:
+        A list of [path, name, extraction method] entries, one per converted item.
+    """
     output_dir = tempfile.mkdtemp(prefix="pst_", dir=working_directory)
-    command = [
-        "readpst", "-e", "-t", "e", "-j", "0",
-        "-o", output_dir, os.path.abspath(request.file_path),
-    ]
-    try:
-        # Keep converter output out of memory for large mailboxes.
-        with tempfile.TemporaryFile() as error_log:
+    command = ["readpst", "-e", "-D", "-j", "0", "-o", output_dir, os.path.abspath(request.file_path)]
+    environment = None
+    # readpst uses the current time for a few identifiers (e.g. DTSTAMP, MIME boundaries).
+    # Forcing a specific time will allow two runs to produce consistent output.
+    if faketime_libraries := glob.glob("/usr/lib/*/faketime/libfaketime.so.1"):
+        environment = {**os.environ, "LD_PRELOAD": faketime_libraries[0], "FAKETIME": "2000-01-01 00:00:00"}
+
+    interruption = None
+    # Keep converter output out of memory for large mailboxes.
+    with tempfile.TemporaryFile() as output_log:
+        try:
             process = subprocess.run(
                 command,
-                stdout=subprocess.DEVNULL,
-                stderr=error_log,
+                stdout=output_log,
+                stderr=subprocess.STDOUT,
                 timeout=timeout,
                 check=False,
+                env=environment,
             )
+        except OSError as error:
+            log.warning("Outlook mailbox extraction failed: %s", error)
+            section = ResultTextSection("Outlook mailbox extraction failed", parent=request.result)
+            section.add_line(safe_str(str(error)))
+            return []
+        except subprocess.TimeoutExpired:
+            request.partial()
+            interruption = [f"readpst did not finish within {int(timeout)} seconds."]
+        else:
             if process.returncode:
-                error_log.seek(0)
-                details = safe_str(error_log.read(4096))
-                section = ResultTextSection("Outlook mailbox extraction failed", parent=request.result)
-                section.add_line(f"readpst exited with status {process.returncode}.")
-                if details:
-                    section.add_line(details)
-                return []
-    except (OSError, subprocess.TimeoutExpired) as error:
-        log.warning("Outlook mailbox extraction failed: %s", error)
-        section = ResultTextSection("Outlook mailbox extraction failed", parent=request.result)
-        section.add_line(safe_str(str(error)))
-        return []
+                interruption = [f"readpst exited with status {process.returncode}."]
+                output_size = output_log.seek(0, os.SEEK_END)
+                output_log.seek(max(output_size - 4096, 0))
+                if details := safe_str(output_log.read()).strip():
+                    interruption.append(f"...{details}" if output_size > 4096 else details)
 
     children = []
+    newest = None
+    newest_mtime = -1
     for directory, subdirectories, filenames in os.walk(output_dir):
         subdirectories.sort()
         for filename in sorted(filenames):
             path = os.path.join(directory, filename)
-            if filename.lower().endswith(".eml") and os.path.isfile(path) and not os.path.islink(path):
-                children.append([path, os.path.relpath(path, output_dir), "extract_pst"])
+            if os.path.islink(path) or not os.path.isfile(path):
+                continue
+            child = [path, os.path.relpath(path, output_dir), "extract_pst"]
+            children.append(child)
+            mtime = os.stat(path).st_mtime_ns
+            if mtime > newest_mtime:
+                newest, newest_mtime = child, mtime
 
-    # The existing submission pipeline enforces request.max_extracted.
+    if interruption:
+        if children:
+            # readpst was stopped mid-run, so the file it was writing at that moment is likely truncated.
+            # It writes one file at a time, which makes the most recently modified one to ignore.
+            children.remove(newest)
+            interruption.append(
+                f"{len(children)} item(s) were converted before the interruption and are extracted. "
+                f"'{newest[1]}' was being written at that moment and is discarded as likely truncated."
+            )
+        section = ResultTextSection(
+            "Outlook mailbox extraction incomplete" if children else "Outlook mailbox extraction failed",
+            parent=request.result,
+        )
+        section.add_lines(interruption)
+
     return children
