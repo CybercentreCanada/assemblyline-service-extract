@@ -4,3 +4,5 @@ python3-lxml
 unrar
 gpg
 zpaq
+pst-utils
+libfaketime

@@ -1,0 +1,364 @@
+{
+  "extra": {
+    "drop_file": false,
+    "score": 0,
+    "sections": [
+      {
+        "auto_collapse": false,
+        "body": "Outlook Data File - abc/Calendar/1.ics\nOutlook Data File - abc/Calendar/2.ics\nOutlook Data File - abc/Calendar/3.ics\nOutlook Data File - abc/Calendar/4.ics\nOutlook Data File - abc/Calendar/5.ics\nOutlook Data File - abc/Calendar/6.ics\nOutlook Data File - abc/Calendar/7.ics\nOutlook Data File - abc/Contacts/1.vcf\nOutlook Data File - abc/Contacts/2.vcf\nOutlook Data File - abc/Contacts/3.vcf\nOutlook Data File - abc/Contacts/4.vcf\nOutlook Data File - abc/Contacts/5.vcf\nOutlook Data File - abc/Contacts/6.vcf\nOutlook Data File - abc/Contacts/7.vcf\nOutlook Data File - abc/Contacts/8.vcf\nOutlook Data File - abc/Deleted Items/1.ics\nOutlook Data File - abc/Deleted Items/2.ics\nOutlook Data File - abc/Deleted Items/3.ics\nOutlook Data File - abc/kma/1.eml\nOutlook Data File - abc/kma/10.eml\nOutlook Data File - abc/kma/11.eml\nOutlook Data File - abc/kma/12.eml\nOutlook Data File - abc/kma/13.eml\nOutlook Data File - abc/kma/2.eml\nOutlook Data File - abc/kma/3.eml\nOutlook Data File - abc/kma/4.eml\nOutlook Data File - abc/kma/5.eml\nOutlook Data File - abc/kma/6.eml\nOutlook Data File - abc/kma/7.eml\nOutlook Data File - abc/kma/8.eml\nOutlook Data File - abc/kma/9.eml",
+        "body_config": {},
+        "body_format": "TEXT",
+        "classification": "TLP:C",
+        "depth": 0,
+        "heuristic": {
+          "attack_ids": [],
+          "frequency": 1,
+          "heur_id": 1,
+          "score": 0,
+          "score_map": {},
+          "signatures": {}
+        },
+        "promote_to": null,
+        "tags": {
+          "file": {
+            "name": {
+              "extracted": [
+                "Outlook Data File - abc/Calendar/1.ics",
+                "Outlook Data File - abc/Calendar/2.ics",
+                "Outlook Data File - abc/Calendar/3.ics",
+                "Outlook Data File - abc/Calendar/4.ics",
+                "Outlook Data File - abc/Calendar/5.ics",
+                "Outlook Data File - abc/Calendar/6.ics",
+                "Outlook Data File - abc/Calendar/7.ics",
+                "Outlook Data File - abc/Contacts/1.vcf",
+                "Outlook Data File - abc/Contacts/2.vcf",
+                "Outlook Data File - abc/Contacts/3.vcf",
+                "Outlook Data File - abc/Contacts/4.vcf",
+                "Outlook Data File - abc/Contacts/5.vcf",
+                "Outlook Data File - abc/Contacts/6.vcf",
+                "Outlook Data File - abc/Contacts/7.vcf",
+                "Outlook Data File - abc/Contacts/8.vcf",
+                "Outlook Data File - abc/Deleted Items/1.ics",
+                "Outlook Data File - abc/Deleted Items/2.ics",
+                "Outlook Data File - abc/Deleted Items/3.ics",
+                "Outlook Data File - abc/kma/1.eml",
+                "Outlook Data File - abc/kma/10.eml",
+                "Outlook Data File - abc/kma/11.eml",
+                "Outlook Data File - abc/kma/12.eml",
+                "Outlook Data File - abc/kma/13.eml",
+                "Outlook Data File - abc/kma/2.eml",
+                "Outlook Data File - abc/kma/3.eml",
+                "Outlook Data File - abc/kma/4.eml",
+                "Outlook Data File - abc/kma/5.eml",
+                "Outlook Data File - abc/kma/6.eml",
+                "Outlook Data File - abc/kma/7.eml",
+                "Outlook Data File - abc/kma/8.eml",
+                "Outlook Data File - abc/kma/9.eml"
+              ]
+            }
+          }
+        },
+        "title_text": "Successfully extracted 31 files",
+        "zeroize_on_tag_safe": false
+      }
+    ]
+  },
+  "files": {
+    "extracted": [
+      {
+        "name": "Outlook Data File - abc/Calendar/6.ics",
+        "sha256": "0ba6354253633421eb6a4a8b0c0130b160a313c1138c66773879c672158b82e9"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/7.eml",
+        "sha256": "154f18756bb9e1648484c4b246dcc25a03c73140f4b31ab9b65b7c0f0f3a7ab7"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/2.ics",
+        "sha256": "1a6707465d0b8f96d72fbea117579d47015b9027a2cbb751172765593b7f5409"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/5.eml",
+        "sha256": "1e89c9387f892acde733cfb05d2c188b29940cb5b46af50934e57c599e92eff3"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/12.eml",
+        "sha256": "26fd931869c2a3eae14ff3cea39d427b07d8e6c027f464cc00390a8cdb611e18"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/3.vcf",
+        "sha256": "29ab164470f13e6ed691d6262325d1d331003533b71adf068f2386e0ca9a26b1"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/5.ics",
+        "sha256": "2e474e4e8bfdf1e0a3db70673d1341bb7fd1380648c12cbe2c8bdb31f4e4b9da"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/1.eml",
+        "sha256": "3ef93f9b7316fe0d43d626a86da921da4f8ceb29be412ebfcc70be5b4841e43d"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/2.vcf",
+        "sha256": "488389be47bc080703313614248f8fa95d78a8673c2ece81069513b410d0a0a2"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/11.eml",
+        "sha256": "54630f98432a17ee1ba197a3701ac4c9858023f4bc2ee7fcbe63edb552ce5c83"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/8.eml",
+        "sha256": "5836b504e96a83d464e475a59693e23e52ae85a15fac30da96232a9b91b13087"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/4.vcf",
+        "sha256": "5d4099e44a6fc61e6b61fa11b0d5d98a1835d2219b4f379b97a6ed9e07cd9adc"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/3.ics",
+        "sha256": "5d8c23ae820c6a3b4f99261a15af17c235ebd9fd0c74f229dd9ab935e01e9721"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/6.vcf",
+        "sha256": "5fae6126a9e51c95169cc5b53ca2a7d4092e4e1565370e14e617cc4e486c17b1"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/3.eml",
+        "sha256": "63866da2b99dfc050188f3938c13306dd52aef6288b10db97effb0955185ffd9"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/5.vcf",
+        "sha256": "641e094bd0b3e98f5b598489f55cc13f3266d2008bb4240c184b5ae924fe8f0f"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/4.ics",
+        "sha256": "8a0be601180f18194a98fe905071ae1d2dd01de6ba0dad63e72b41b7bb078df5"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/9.eml",
+        "sha256": "8b6fcb3054e2fb53ad2f9e17352477a884be22ae5e808d4910f840754e46bc7f"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/10.eml",
+        "sha256": "95e739227d52b1e2059e706e95c56b49645b6cd37259ff30164ea494b589054b"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/1.ics",
+        "sha256": "9ce8b6f1ad1503f35f02e5a140ec768b83a0ff6fdd07902c953419c39c307b97"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/13.eml",
+        "sha256": "a733494bc35e3239d6a3c86264c592e271a51fac70b657fe60f993e260cb942c"
+      },
+      {
+        "name": "Outlook Data File - abc/Deleted Items/1.ics",
+        "sha256": "b31438b34b810ca7d728aa00ae82f6f5391c14a159917494e930a00e1113bf5e"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/7.vcf",
+        "sha256": "b973c5a714025e43e5ccd530a87134c7d08698560cbc65cdb819d087741b97fe"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/4.eml",
+        "sha256": "c0c6dafa1801f7bc52cd91baef0dc320b7d6d1234e6fbc50e7fd91551d3353ea"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/1.vcf",
+        "sha256": "cd37a8a353bbf8adf7a899808581ff09a0196905494a19f2959264fc087a6631"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/6.eml",
+        "sha256": "d3cf6923466271de55bad198e9bd45c52187a60f4ec56a9126bb104194f0cf90"
+      },
+      {
+        "name": "Outlook Data File - abc/Deleted Items/3.ics",
+        "sha256": "d4afe84cf0baa8966758593b3be9cca762bba22f31355f000650d72d3de428d1"
+      },
+      {
+        "name": "Outlook Data File - abc/kma/2.eml",
+        "sha256": "dd254e325c7cfe8b929f20f5209fa9cfa758982541b716be7e4ccbeb6ddd06bc"
+      },
+      {
+        "name": "Outlook Data File - abc/Contacts/8.vcf",
+        "sha256": "deaecf029528ded23249d36ad1c97aff4131a18db1f7a32633d18bfb3efe00cf"
+      },
+      {
+        "name": "Outlook Data File - abc/Calendar/7.ics",
+        "sha256": "efb0cd1fa75b19ce09462e03c794b89edb10db36e5017938ebce3e3362227e20"
+      },
+      {
+        "name": "Outlook Data File - abc/Deleted Items/2.ics",
+        "sha256": "f43dd306a2abd564313848d85fe633942812945ac159f0af7b5d0ec697dd25be"
+      }
+    ],
+    "supplementary": []
+  },
+  "results": {
+    "heuristics": [
+      {
+        "attack_ids": [],
+        "heur_id": 1,
+        "signatures": []
+      }
+    ],
+    "tags": {
+      "file.name.extracted": [
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/1.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/2.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/3.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/4.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/5.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/6.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Calendar/7.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/1.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/2.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/3.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/4.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/5.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/6.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/7.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Contacts/8.vcf"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Deleted Items/1.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Deleted Items/2.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/Deleted Items/3.ics"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/1.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/10.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/11.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/12.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/13.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/2.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/3.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/4.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/5.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/6.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/7.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/8.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Outlook Data File - abc/kma/9.eml"
+        }
+      ]
+    },
+    "temp_submission_data": {}
+  }
+}

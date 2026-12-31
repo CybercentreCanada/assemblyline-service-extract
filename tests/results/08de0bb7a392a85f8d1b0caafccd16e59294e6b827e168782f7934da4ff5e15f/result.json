@@ -1,0 +1,184 @@
+{
+  "extra": {
+    "drop_file": false,
+    "score": 0,
+    "sections": [
+      {
+        "auto_collapse": false,
+        "body": "Archive Folders/Deleted Items/1.eml\nArchive Folders/Deleted Items/2.eml\nArchive Folders/Deleted Items/3.eml\nArchive Folders/Deleted Items/4.eml\nArchive Folders/Inbox/1.eml\nArchive Folders/Inbox/2.eml\nArchive Folders/Outbox/1.eml\nArchive Folders/Sent Items/1.eml\nArchive Folders/Sent Items/2.eml\nArchive Folders/Sent Items/3.eml\nArchive Folders/Sent Items/4.eml\nArchive Folders/Sent Items/5.eml\nArchive Folders/Sent Items/6.eml",
+        "body_config": {},
+        "body_format": "TEXT",
+        "classification": "TLP:C",
+        "depth": 0,
+        "heuristic": {
+          "attack_ids": [],
+          "frequency": 1,
+          "heur_id": 1,
+          "score": 0,
+          "score_map": {},
+          "signatures": {}
+        },
+        "promote_to": null,
+        "tags": {
+          "file": {
+            "name": {
+              "extracted": [
+                "Archive Folders/Deleted Items/1.eml",
+                "Archive Folders/Deleted Items/2.eml",
+                "Archive Folders/Deleted Items/3.eml",
+                "Archive Folders/Deleted Items/4.eml",
+                "Archive Folders/Inbox/1.eml",
+                "Archive Folders/Inbox/2.eml",
+                "Archive Folders/Outbox/1.eml",
+                "Archive Folders/Sent Items/1.eml",
+                "Archive Folders/Sent Items/2.eml",
+                "Archive Folders/Sent Items/3.eml",
+                "Archive Folders/Sent Items/4.eml",
+                "Archive Folders/Sent Items/5.eml",
+                "Archive Folders/Sent Items/6.eml"
+              ]
+            }
+          }
+        },
+        "title_text": "Successfully extracted 13 files",
+        "zeroize_on_tag_safe": false
+      }
+    ]
+  },
+  "files": {
+    "extracted": [
+      {
+        "name": "Archive Folders/Sent Items/4.eml",
+        "sha256": "08bac56f3e66c052fffe6741fff9c6d70aad0cf48d63cc21b024043081697f0a"
+      },
+      {
+        "name": "Archive Folders/Deleted Items/2.eml",
+        "sha256": "1fc0fbc4a6681beeb29b28cf14138e4f29d65fd7147ca4f16a3553b9b457967c"
+      },
+      {
+        "name": "Archive Folders/Sent Items/6.eml",
+        "sha256": "6a07d378ae4e816d3f9256792b19a0768a9d4a4a5a5d4dc2a3f2196f272cc1f7"
+      },
+      {
+        "name": "Archive Folders/Outbox/1.eml",
+        "sha256": "6b192181e37c5f77bfee2b8b316a3756fe39cc8fa24d0b969b92758fbdf0abfd"
+      },
+      {
+        "name": "Archive Folders/Sent Items/5.eml",
+        "sha256": "893ce1a3fffd3f59f5bb871009b91bf5903a0baa633704a8c8d7a00e9a72cc08"
+      },
+      {
+        "name": "Archive Folders/Sent Items/2.eml",
+        "sha256": "93044b8cf4e1d98607292264c764e193f36394722efd98e027875bfec2176ecd"
+      },
+      {
+        "name": "Archive Folders/Inbox/1.eml",
+        "sha256": "977582c98f5b597f8b26795fdd6702a602f11be2a195dfddf66054de27be0ac2"
+      },
+      {
+        "name": "Archive Folders/Deleted Items/1.eml",
+        "sha256": "a324736b600e1841d167de6ef26ce9638896f18269079410c71890ae412bcee2"
+      },
+      {
+        "name": "Archive Folders/Deleted Items/3.eml",
+        "sha256": "b1d92d6a33f67b1bd7b5df01c0fdab824c3d667aea03cc3e3af8b66d75ad830b"
+      },
+      {
+        "name": "Archive Folders/Deleted Items/4.eml",
+        "sha256": "bc23a16a86c1f111bf99369265626126deff6d7aed7d40cbee3064b75ebd5d04"
+      },
+      {
+        "name": "Archive Folders/Sent Items/1.eml",
+        "sha256": "cd570cdfd63ad020dba3dd675c83105951f3fae32ea44cbee80b5294c55dde6d"
+      },
+      {
+        "name": "Archive Folders/Sent Items/3.eml",
+        "sha256": "d308cb9d8262b62b22b490b692904da89e9056d35f643aae3a2c9735f7809e31"
+      },
+      {
+        "name": "Archive Folders/Inbox/2.eml",
+        "sha256": "edca40cb844471aeac086a2c09d8973e0b8f95c871b38f88d8e20788b1f60b43"
+      }
+    ],
+    "supplementary": []
+  },
+  "results": {
+    "heuristics": [
+      {
+        "attack_ids": [],
+        "heur_id": 1,
+        "signatures": []
+      }
+    ],
+    "tags": {
+      "file.name.extracted": [
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Deleted Items/1.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Deleted Items/2.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Deleted Items/3.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Deleted Items/4.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Inbox/1.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Inbox/2.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Outbox/1.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/1.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/2.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/3.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/4.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/5.eml"
+        },
+        {
+          "heur_id": 1,
+          "signatures": [],
+          "value": "Archive Folders/Sent Items/6.eml"
+        }
+      ]
+    },
+    "temp_submission_data": {}
+  }
+}
