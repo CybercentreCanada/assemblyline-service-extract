@@ -66,6 +66,7 @@ from refinery.lib.inno.emulator import InnoSetupEmulator, NewPassword
 from refinery.lib.inno.ifps import IFPSFile
 
 from extract.ext import py2exe_extractor, py_decompylepp, py_uncompyle6, pyinstaller
+from extract.ext.pst import extract_pst
 from extract.ext.repair_zip import BadZipfile, RepairZip
 from extract.ext.xxuudecode import decode_from_file as xxuu_decode_from_file
 from extract.ext.xxuudecode import uu_character, xx_character
@@ -336,6 +337,9 @@ class Extract(ServiceBase):
             summary_section_heuristic = 1
         elif request.file_type == "archive/tnef":
             extracted = self.extract_tnef(request)
+            summary_section_heuristic = 1
+        elif request.file_type in ("archive/mail/pst", "archive/mail/ost"):
+            extracted = extract_pst(request, self.working_directory, 2 * self.service_attributes.timeout / 3, self.log)
             summary_section_heuristic = 1
         elif request.file_type == "archive/ace":
             extracted = self.extract_ace(request)
